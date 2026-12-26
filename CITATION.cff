@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it as below."
+type: software
+title: "Which power plants are built when CO2 gets a price? A beginner-friendly GAMS model"
+authors:
+  - family-names: Kumar
+    given-names: Rajat
+    affiliation: "Brandenburg University of Technology Cottbus-Senftenberg"
+date-released: 2026-12-26
+license: MIT
+repository-code: "https://github.com/errajat060/co2-price-investment-gams"
+keywords:
+  - GAMS
+  - linear programming
+  - capacity expansion
+  - CO2 price
+  - energy system modelling
