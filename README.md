@@ -3,6 +3,9 @@
 A small investment model in GAMS for people who are new to energy system modelling. Three regions start without any
 power plants. The model finds the cheapest plants to build, for three CO2 prices.
 
+**Rajat Kumar** · M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
+[Portfolio](https://github.com/errajat060/energy-modelling-projects) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88)
+
 You need only GAMS. The free demo licence is enough, and all data is inside the one model file.
 
 ## Result
