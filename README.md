@@ -104,6 +104,12 @@ The electricity price in the results is the marginal value of rule 2: the cost o
 The question comes from an exercise in the course Energy Systems Modelling at BTU Cottbus-Senftenberg. This version has
 its own data, so the results are not those of the exercise. Course material is not included.
 
+## How to cite
+
+R. Kumar, "Which power plants are built when CO2 gets a price? A beginner-friendly GAMS model," 2026. [Online]. Available: https://github.com/errajat060/co2-price-investment-gams
+
+Author: Rajat Kumar, ORCID [0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099). You can also use the **Cite this repository** button on the right of the GitHub page.
+
 ## Licence
 
 MIT. You may use, change and share the code if you keep the licence text.
