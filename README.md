@@ -13,7 +13,7 @@ A small investment model in GAMS for people who are new to energy system modelli
 power plants. The model finds the cheapest plants to build, for three CO2 prices.
 
 **Rajat Kumar** · M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
-[Portfolio](https://github.com/errajat060/energy-modelling-projects) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
+[Portfolio](https://github.com/errajat060/energy-modelling-projects) · [Website](https://errajat060.github.io/energy-modelling-projects/) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
 
 You need only GAMS. The free demo licence is enough, and all data is inside the one model file.
 
