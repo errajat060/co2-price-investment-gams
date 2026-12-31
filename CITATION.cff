@@ -10,6 +10,7 @@ authors:
 date-released: 2026-12-26
 license: MIT
 repository-code: "https://github.com/errajat060/co2-price-investment-gams"
+url: "https://errajat060.github.io/energy-modelling-projects/#co2-price-investment-gams"
 keywords:
   - GAMS
   - linear programming
