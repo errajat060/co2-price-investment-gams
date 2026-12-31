@@ -112,6 +112,11 @@ The electricity price in the results is the marginal value of rule 2: the cost o
 The question comes from an exercise in the course Energy Systems Modelling at BTU Cottbus-Senftenberg. This version has
 its own data, so the results are not those of the exercise. Course material is not included.
 
+## Questions and thanks
+
+- **A question or a mistake?** [Open an issue](https://github.com/errajat060/co2-price-investment-gams/issues/new) or [write to me from my website](https://errajat060.github.io/energy-modelling-projects/#write).
+- **Was it useful?** A star helps other people find it. If you use a number, a figure or code, please cite it: GitHub shows "Cite this repository" on the right.
+
 ## Licence
 
 MIT. You may use, change and share the code if you keep the licence text.

@@ -1,21 +1,7 @@
-# Security Policy
+# Security
 
-## Supported Versions
+This repository holds a model, its data and its results. It has no login, no server and no personal data.
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Only the newest version on the default branch is maintained.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
-
-## Reporting a Vulnerability
-
-Use this section to tell people how to report a vulnerability.
-
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+If you find a security problem, please use "Report a vulnerability" in the Security tab if you can see it, or write to me on [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/). Please do not put the details into a public issue. For a wrong number or a question, a normal issue is the right place.
