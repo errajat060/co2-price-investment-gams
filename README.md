@@ -1,5 +1,9 @@
 # Which power plants are built when CO2 gets a price? (GAMS)
 
+<a href="https://errajat060.github.io/energy-modelling-projects/#watch-co2-price-investment-gams"><img src="https://errajat060.github.io/energy-modelling-projects/scenes/co2-price-investment-gams.svg" width="560" alt="Moving drawing. Without a CO₂ price the model builds lignite plants. The CO₂ price rises to 80 EUR/t. Lignite disappears, wind grows and emissions fall by 96 %. The data are an own example."></a>
+
+**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-co2-price-investment-gams)** · [Interactive hub with all 14 projects](https://errajat060.github.io/energy-modelling-projects/hub/)
+
 [![Tests](https://github.com/errajat060/co2-price-investment-gams/actions/workflows/smoke-checks.yml/badge.svg)](https://github.com/errajat060/co2-price-investment-gams/actions/workflows/smoke-checks.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
