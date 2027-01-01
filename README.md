@@ -9,7 +9,7 @@
 [![Tests](https://github.com/errajat060/co2-price-investment-gams/actions/workflows/smoke-checks.yml/badge.svg)](https://github.com/errajat060/co2-price-investment-gams/actions/workflows/smoke-checks.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
-[![Portfolio](https://img.shields.io/badge/portfolio-14%20projects-1f5fa8)](https://errajat060.github.io/energy-modelling-projects/)
+[![Portfolio](https://errajat060.github.io/energy-modelling-projects/badge.svg)](https://errajat060.github.io/energy-modelling-projects/)
 
 [![GAMS](https://img.shields.io/badge/GAMS-1f4e79)](co2_price_investment.gms)
 [![Python check](https://img.shields.io/badge/Python%20check-3776AB?logo=python&logoColor=white)](check/check_with_python.py)
