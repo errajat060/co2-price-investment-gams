@@ -115,6 +115,8 @@ its own data, so the results are not those of the exercise. Course material is n
 <!-- related -->
 ## Related projects
 
+- [How often does a gas power plant run if it burns hydrogen?](https://github.com/errajat060/hydrogen-gas-turbine-dispatch)
+- [How much cheap power can an electrolyzer use next to a slow gas reformer?](https://github.com/errajat060/electrolyzer-beside-gas-reformer)
 - [What can a factory do with surplus wind power?](https://github.com/errajat060/offshore-wind-surplus-steam)
 - [How large must a backup plant be for calm, dark weeks?](https://github.com/errajat060/backup-plant-wind-solar-battery)
 - [What does it cost to avoid the worst case when demand is unknown?](https://github.com/errajat060/risk-averse-investment-planner-gams)
