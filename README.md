@@ -115,6 +115,7 @@ its own data, so the results are not those of the exercise. Course material is n
 <!-- related -->
 ## Related projects
 
+- [What can a factory do with surplus wind power?](https://github.com/errajat060/offshore-wind-surplus-steam)
 - [How large must a backup plant be for calm, dark weeks?](https://github.com/errajat060/backup-plant-wind-solar-battery)
 - [What does it cost to avoid the worst case when demand is unknown?](https://github.com/errajat060/risk-averse-investment-planner-gams)
 - [How much heat of a town can come from cheap power?](https://github.com/errajat060/town-heat-from-cheap-power)
